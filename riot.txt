@@ -1,0 +1,5 @@
+# Placeholder for Riot Developer Portal site verification.
+# Replace the entire contents of this file with the exact verification
+# code Riot provides when you submit the Production application.
+# The final file must contain only that code: no comments, and no extra
+# whitespace or newlines beyond what Riot specifies.

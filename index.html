@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NuAnalytics — Analytics overlay for League of Legends and Marvel Rivals</title>
+  <meta name="description" content="Free Windows desktop overlay for League of Legends and Marvel Rivals. League champ-select help from public aggregate stats; Marvel Rivals draft tracking and pick suggestions. Private beta. Not endorsed by Riot Games.">
+  <link rel="canonical" href="https://nuanalytics.app/">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+  <meta name="theme-color" content="#121411">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nuanalytics.app/">
+  <meta property="og:title" content="NuAnalytics — Analytics overlay for League of Legends and Marvel Rivals">
+  <meta property="og:description" content="Free Windows desktop overlay for League of Legends and Marvel Rivals. No hidden in-match information. Private beta.">
+  <link rel="stylesheet" href="/fonts/faces.css?v=3">
+  <link rel="stylesheet" href="/styles.css?v=3">
+  <script>
+    try {
+      if (localStorage.getItem('nuanalytics.theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch { /* storage unavailable: stay on the light frame */ }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="NuAnalytics home">
+        <span class="mark"><img src="/brand/nu-mark.png" alt=""></span>
+        <span class="brand-rule"></span>
+        <span class="wordmark"><span class="word">NuAnalytics</span><span class="tag">Game overlays &amp; insights</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/" aria-current="page">Product</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </nav>
+      <div class="session">
+        <button type="button" class="theme-toggle" id="theme-toggle" role="switch" aria-checked="false">
+          <span>Dark mode</span><span class="track"><span class="knob"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="overview" aria-label="Product">
+        <div class="title-block">
+          <p class="eyebrow">League of Legends · Marvel Rivals</p>
+          <div class="headline">
+            <h1>Analytics overlay</h1>
+            <span class="live-badge"><i aria-hidden="true"></i>IN DEVELOPMENT · PRIVATE BETA</span>
+          </div>
+          <p class="lede">NuAnalytics is a free, independent Windows desktop overlay for League of Legends and Marvel Rivals. For League, it helps you weigh champ-select options with public aggregate stats and gets out of the way when the game starts. For Marvel Rivals, a working prototype already tracks drafts and suggests picks from public meta data. It never gives hidden in-match information, and it never picks or bans for you.</p>
+        </div>
+      </section>
+      <div class="readout" aria-label="Status">
+        <div><span class="k">Price</span><span class="v">Free to use</span></div>
+        <span class="readout-rule"></span>
+        <div><span class="k">Platform</span><span class="v">Windows · Overwolf</span></div>
+        <span class="readout-rule"></span>
+        <div><span class="k">Status</span><span class="v">Private beta</span></div>
+        <img class="crosshair" src="/brand/crosshair.svg" alt="">
+      </div>
+      <p class="data-line">The app is not publicly listed yet. After Riot Games and Overwolf approval, it will be available through Overwolf. Until then, access is limited to a private beta. A free tier will remain if paid features are ever added. The first release has no ads. If ads are enabled later, they will appear only in the NuAnalytics desktop window, never over a game, a loading screen, or the Riot Client.</p>
+
+      <section class="section" id="league">
+        <p class="eyebrow">League of Legends</p>
+        <h2>What it does for League</h2>
+        <div class="grid-2">
+          <article class="team-card">
+            <h2>The overlay <span class="card-meta">League</span></h2>
+            <div class="body">
+              <ul class="list">
+                <li>In champ select, lists several champion options for your assigned role, each with reasons from public aggregate win, pick, and ban rates for the patch, rank tier, role, and team needs.</li>
+                <li>You decide. Nothing is auto-picked, banned, or locked.</li>
+                <li>The overlay hides at the loading screen and match start. It does not display during gameplay.</li>
+                <li>After the game, a short summary from end-of-game data the client already shows (result, queue, patch), plus trends from your own matches.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="coverage" aria-label="What NuAnalytics does not do in League">
+            <div class="cov-head"><span>Riot policy</span><img src="/brand/slash-card.svg" alt=""></div>
+            <h2>What it doesn’t</h2>
+            <ul class="list">
+              <li>No hidden information, and no session-specific information that would have been unknown to you.</li>
+              <li>No enemy cooldown, summoner-spell, item, ward, or jungle-timer tracking, and no unfair in-match advantage.</li>
+              <li>No Arena or augment statistics, including augment or Arena item win rates.</li>
+              <li>No Brawl, Swarm, or Teamfight Tactics data, and no custom games.</li>
+              <li>No other players’ Riot IDs, names, or PUUIDs, and no identifying players hidden by the game.</li>
+              <li>No unofficial MMR or ELO calculator, and no instruction-style “pick this” that dictates your decision.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="data-line">For League, a hosted backend calls Riot’s Match-V5, League-V4, and Data Dragon APIs to compute aggregate champion statistics. Only aggregates are stored; individual PUUIDs, Riot IDs, and raw matches from that process are not retained or shown. The API key stays on the server and is never shipped in the app. Champ-select and end-of-game state come from the League client through Overwolf’s Game Events Provider. There is no memory reading. Details are in the <a href="/privacy">Privacy Policy</a>.</p>
+      </section>
+
+      <section class="section" id="flow">
+        <h2>League user flow</h2>
+        <ol class="flow">
+          <li><strong>Install</strong><span>Install the Windows app, built on Overwolf Electron. No account is required. An optional Google, Discord, or email sign-in can sync settings.</span></li>
+          <li><strong>Champ select</strong><span>When champion select starts, the overlay lists several options for your role, each with the aggregate reasons behind it.</span></li>
+          <li><strong>You pick, it hides</strong><span>You make the decision. The overlay hides at the loading screen and match start, and does not show during gameplay.</span></li>
+          <li><strong>Post-game</strong><span>After the match, a short summary uses end-of-game data the client already presents (result, queue, patch), plus trends from your own matches.</span></li>
+        </ol>
+      </section>
+
+      <section class="section" id="marvel">
+        <p class="eyebrow">Marvel Rivals</p>
+        <h2>What it does for Marvel Rivals</h2>
+        <article class="team-card">
+          <h2>Working prototype <span class="card-meta">Unreleased</span></h2>
+          <div class="body">
+            <p>Marvel Rivals is the first game on the NuAnalytics platform. A working, unreleased prototype already runs in the same Windows app.</p>
+            <ul class="list">
+              <li>Live draft tracking of picks, bans, and mid-match hero swaps from Overwolf’s Game Events Provider.</li>
+              <li>Pick suggestions during character select and while holding Tab in a match, drawn from public meta data, with the reasons behind each suggestion (role needs, team balance, map, and similar factors).</li>
+              <li>A Live Match desktop window that shows both teams and public career rows. Players whose names the game hides are never looked up.</li>
+              <li>No account required. It never exposes hidden information, such as enemy ultimate charge.</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="screenshots">
+        <h2>League screenshots</h2>
+        <p class="data-line" style="margin-top:0; margin-bottom:14px;">League UI is still in development, so these are placeholders — not live captures. Mockups of this user flow will replace them before a Riot Production application is submitted. The Marvel Rivals prototype already has a working desktop and overlay UI in the app itself.</p>
+        <div class="shots">
+          <figure class="shot">
+            <div class="ad-label"><span>Placeholder 1 of 3</span><span>+</span></div>
+            <div class="ad-frame">
+              <div class="shot-frame">
+                <img src="/brand/scan.svg" alt="">
+                <span class="shot-badge">Placeholder</span>
+                <span>Champ select — not captured yet</span>
+              </div>
+              <i class="tick tl"></i><i class="tick br"></i>
+            </div>
+            <figcaption>Champ select: a list of champion options for your role, each with the aggregate reasons behind it.</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="ad-label"><span>Placeholder 2 of 3</span><span>+</span></div>
+            <div class="ad-frame">
+              <div class="shot-frame">
+                <img src="/brand/scan.svg" alt="">
+                <span class="shot-badge">Placeholder</span>
+                <span>Hides at match start — not captured yet</span>
+              </div>
+              <i class="tick tl"></i><i class="tick br"></i>
+            </div>
+            <figcaption>The overlay hiding at loading screen and match start. Nothing is shown during gameplay.</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="ad-label"><span>Placeholder 3 of 3</span><span>+</span></div>
+            <div class="ad-frame">
+              <div class="shot-frame">
+                <img src="/brand/scan.svg" alt="">
+                <span class="shot-badge">Placeholder</span>
+                <span>Post-game summary — not captured yet</span>
+              </div>
+              <i class="tick tl"></i><i class="tick br"></i>
+            </div>
+            <figcaption>Post-game summary from end-of-game data the client already presents (result, queue, patch), plus trends from your own matches.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="callout">
+          <div class="card-bar">Contact</div>
+          <div class="body">
+            <p>NuAnalytics is in private beta, not a public or open beta. For product questions, privacy requests, or Riot review, email <a href="mailto:Bardethius@gmail.com">Bardethius@gmail.com</a>.</p>
+            <a class="btn btn-primary" href="mailto:Bardethius@gmail.com">Email NuAnalytics</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="boilerplate">NuAnalytics isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+      <p class="footer-notes">NuAnalytics is an independent product. It is not affiliated with, endorsed by, or sponsored by NetEase, Marvel, or the publishers of Marvel Rivals. Marvel Rivals and related marks are trademarks of their respective owners.</p>
+      <div class="footer-row">
+        <p class="footer-meta">© 2026 Ricardo Mendez (NuAnalytics). Texas, USA.</p>
+        <nav class="footer-nav" aria-label="Legal">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+          <a href="mailto:Bardethius@gmail.com">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+      var dark = document.documentElement.dataset.theme === 'dark';
+      btn.setAttribute('aria-checked', dark ? 'true' : 'false');
+      btn.addEventListener('click', function () {
+        var on = document.documentElement.dataset.theme !== 'dark';
+        if (on) document.documentElement.dataset.theme = 'dark';
+        else delete document.documentElement.dataset.theme;
+        btn.setAttribute('aria-checked', on ? 'true' : 'false');
+        try { localStorage.setItem('nuanalytics.theme', on ? 'dark' : 'light'); } catch (e) {}
+      });
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — NuAnalytics</title>
+  <meta name="description" content="The requested page was not found on nuanalytics.app.">
+  <link rel="canonical" href="https://nuanalytics.app/404">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+  <meta name="theme-color" content="#121411">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nuanalytics.app/404">
+  <meta property="og:title" content="Page not found — NuAnalytics">
+  <meta property="og:description" content="The requested page was not found on nuanalytics.app.">
+  <link rel="stylesheet" href="/fonts/faces.css?v=3">
+  <link rel="stylesheet" href="/styles.css?v=3">
+  <script>
+    try {
+      if (localStorage.getItem('nuanalytics.theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch { /* storage unavailable: stay on the light frame */ }
+  </script>
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="NuAnalytics home">
+        <span class="mark"><img src="/brand/nu-mark.png" alt=""></span>
+        <span class="brand-rule"></span>
+        <span class="wordmark"><span class="word">NuAnalytics</span><span class="tag">Game overlays &amp; insights</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Product</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </nav>
+      <div class="session">
+        <button type="button" class="theme-toggle" id="theme-toggle" role="switch" aria-checked="false">
+          <span>Dark mode</span><span class="track"><span class="knob"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="error">
+    <div class="wrap">
+      <p class="eyebrow">404</p>
+      <p class="empty-title">That page is not here.</p>
+      <p>The link may be outdated, or the page may have moved. The product page, Privacy Policy, and Terms of Service are still available.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="/">Back to NuAnalytics</a>
+        <a class="btn btn-secondary" href="/privacy">Privacy Policy</a>
+        <a class="btn btn-secondary" href="/terms">Terms of Service</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="boilerplate">NuAnalytics isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+      <p class="footer-notes">NuAnalytics is an independent product. It is not affiliated with, endorsed by, or sponsored by NetEase, Marvel, or the publishers of Marvel Rivals. Marvel Rivals and related marks are trademarks of their respective owners.</p>
+      <div class="footer-row">
+        <p class="footer-meta">© 2026 Ricardo Mendez (NuAnalytics). Texas, USA.</p>
+        <nav class="footer-nav" aria-label="Legal">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+          <a href="mailto:Bardethius@gmail.com">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+      var dark = document.documentElement.dataset.theme === 'dark';
+      btn.setAttribute('aria-checked', dark ? 'true' : 'false');
+      btn.addEventListener('click', function () {
+        var on = document.documentElement.dataset.theme !== 'dark';
+        if (on) document.documentElement.dataset.theme = 'dark';
+        else delete document.documentElement.dataset.theme;
+        btn.setAttribute('aria-checked', on ? 'true' : 'false');
+        try { localStorage.setItem('nuanalytics.theme', on ? 'dark' : 'light'); } catch (e) {}
+      });
+    })();
+  </script>
+
+</body>
+</html>

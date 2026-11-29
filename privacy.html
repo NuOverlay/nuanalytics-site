@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — NuAnalytics</title>
+  <meta name="description" content="Privacy Policy for NuAnalytics, a desktop analytics overlay for League of Legends. Effective November 28, 2026.">
+  <link rel="canonical" href="https://nuanalytics.app/privacy">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+  <meta name="theme-color" content="#121411">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nuanalytics.app/privacy">
+  <meta property="og:title" content="Privacy Policy — NuAnalytics">
+  <meta property="og:description" content="Privacy Policy for NuAnalytics, a desktop analytics overlay for League of Legends. Effective November 28, 2026.">
+  <link rel="stylesheet" href="/fonts/faces.css?v=3">
+  <link rel="stylesheet" href="/styles.css?v=3">
+  <script>
+    try {
+      if (localStorage.getItem('nuanalytics.theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch { /* storage unavailable: stay on the light frame */ }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="NuAnalytics home">
+        <span class="mark"><img src="/brand/nu-mark.png" alt=""></span>
+        <span class="brand-rule"></span>
+        <span class="wordmark"><span class="word">NuAnalytics</span><span class="tag">Game overlays &amp; insights</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Product</a>
+        <a href="/privacy" aria-current="page">Privacy</a>
+        <a href="/terms">Terms</a>
+      </nav>
+      <div class="session">
+        <button type="button" class="theme-toggle" id="theme-toggle" role="switch" aria-checked="false">
+          <span>Dark mode</span><span class="track"><span class="knob"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="legal-header wrap">
+      <p class="eyebrow">Legal · Effective November 28, 2026</p>
+      <div class="headline"><h1>Privacy Policy</h1></div>
+    </header>
+
+    <article class="legal wrap">
+      <h2>1. Who we are</h2>
+      <p>NuAnalytics is operated by Ricardo Mendez, doing business as NuAnalytics, in Texas, United States. For privacy questions or to request deletion of your information, email <a href="mailto:Bardethius@gmail.com">Bardethius@gmail.com</a>.</p>
+      <p>NuAnalytics is an independent product. It is not endorsed by Riot Games, Marvel, NetEase, or Overwolf, and it does not reflect the views of those parties.</p>
+
+      <h2>2. Scope</h2>
+      <p>This policy covers the NuAnalytics website at nuanalytics.app and the NuAnalytics Windows desktop app (an Overwolf Electron overlay). The app is built to support more than one game. A working, unreleased prototype exists for Marvel Rivals. League of Legends support is in development. The same privacy rules apply to both.</p>
+      <p>The app can be used without an account. Some features, such as settings sync, may require an optional sign-in.</p>
+
+      <h2>3. Information we collect</h2>
+
+      <h3>3.1 Optional Google account</h3>
+      <p>If you choose to sign in, you authenticate with your Google account through Supabase Auth. We receive the information Google provides for that sign-in, typically your email address and name, and we store a corresponding profile in our Supabase database so we can recognize you and sync settings. We do not receive your Google password.</p>
+
+      <h3>3.2 Match telemetry and in-game stats</h3>
+      <p>When you use the desktop app and have accepted the Terms of Service, the app may upload anonymous match telemetry to our servers. For League of Legends this includes champions picked and banned, queue, patch, match result, a bucketed rank band, team composition (champions and sides only), match duration, and, after the match ends, coarse objective counts and timestamps that were already visible in the client (for example dragons, Baron, turrets, inhibitors, and first blood by team).</p>
+      <p>Identifiers in telemetry are per-match pseudonyms. A player key is derived with a one-way HMAC and a per-match salt; match identifiers are hashed; rank is stored only as a band, not as an exact tier and division. Telemetry events also include the app version, a release channel (for example dev, alpha, or public), and a record that you consented to the then-current Terms version.</p>
+      <p>We do not collect, store, display, or upload other players’ Riot IDs, tags, PUUIDs, or names. Those values never leave your computer. We do not identify or analyze players who are hidden by the game (for example, streamer mode). We do not collect chat, enemy cooldowns, summoner-spell or item trackers, jungle timers, ward information, Arena or augment data, Brawl data, Swarm or Teamfight Tactics data, or custom-game data.</p>
+      <p>For Marvel Rivals, anonymous match telemetry may include heroes picked and swapped on both teams, bans, map and mode, the suggestions shown, and the match result. That telemetry does not include player names. An optional “Use my stats” setting can send your player UID and a coarse rank band so suggestions can use your own hero history; turning it off stops both. Players whose names the game hides are never looked up, and private profiles show no numbers.</p>
+
+      <h3>3.3 Your own Riot ID or PUUID</h3>
+      <p>NuAnalytics does not retain or display individual Riot IDs or PUUIDs as part of its current League design. Other players’ Riot IDs and PUUIDs never leave your PC. If a later, optional “my stats” feature needs your own Riot ID or PUUID, we will ask for your opt-in first and update this policy before that collection begins. That use is not part of the current Riot API application, which does not request Account-V1 or Summoner-V4.</p>
+
+      <h3>3.4 Device and app diagnostics</h3>
+      <p>The app may record non-identifying diagnostic information such as Game Events Provider feature health, so we can tell whether missing data came from an overlay outage rather than from your match. The app may also keep local logs on your computer. A developer capture mode can write raw event captures to a local folder on your machine for debugging; those local captures are not uploaded as part of ordinary telemetry.</p>
+
+      <h3>3.5 Public aggregate data from Riot’s APIs</h3>
+      <p>Separately from your use of the app, our hosted backend calls Riot’s public Data Dragon, League-V4, and Match-V5 APIs to compute aggregate champion pick, ban, and win rates by patch, role, rank tier, and queue. Only aggregate counters are stored. Individual PUUIDs, Riot IDs, and raw match records from that process are not retained or shown. The Riot API key is stored on the server and is never shipped in the desktop app.</p>
+
+      <h3>3.6 This website</h3>
+      <p>This website is a static product page. We do not place marketing cookies on it. If you email us, we will have the address and message you send. Our hosting provider (Cloudflare) may process standard technical request logs such as IP address, user agent, and the pages requested, under that provider’s own terms, in order to deliver and secure the site.</p>
+
+      <h2>4. How we use information</h2>
+      <ul class="list">
+        <li>To provide the overlay, post-game summaries, and aggregate champion statistics.</li>
+        <li>To sync optional account settings if you sign in.</li>
+        <li>To operate, debug, and improve the app, including understanding Game Events Provider outages.</li>
+        <li>To record that you accepted a specific Terms version.</li>
+        <li>To respond to your email requests, including access or deletion requests.</li>
+        <li>To comply with law and with Riot Games and Overwolf policies that apply to the product.</li>
+      </ul>
+      <p>We do not sell your personal information. We do not use NuAnalytics as a data broker between the Riot API and another third party. We do not use your information to show in-match advertising, and the current plan does not include ads in the first release. If ads are ever enabled, they would appear only in the NuAnalytics desktop window, never over the game, a loading screen, or the Riot Client.</p>
+
+      <h2>5. Storage and processors</h2>
+      <p>App telemetry, match outcomes, aggregate statistics, and optional account profiles are stored in Supabase and sent through the NuAnalytics backend. We use service providers only to host and operate the product (including Supabase for the database and authentication, and our application host). Those providers process data on our behalf. They may store or process data in the United States or in other locations where they operate.</p>
+
+      <h2>6. Retention</h2>
+      <p>Raw telemetry events are deleted within 30 days. Only de-identified aggregates, such as folded match outcomes and champion-level statistics, are kept after that. Optional account profile information is kept for as long as your account remains open, or as needed to provide the service and meet legal obligations. Local logs and local capture files remain on your computer until you delete them or the app rotates them.</p>
+
+      <h2>7. Sharing</h2>
+      <p>We share information only with the hosting and infrastructure providers described above, when you ask us to (for example, if you email us and we need to follow up), or when we believe disclosure is required by law. We do not share other players’ identities, because we do not collect them. We do not sell personal information.</p>
+
+      <h2>8. Your choices and deletion</h2>
+      <p>You can use the app without signing in. You can decline or stop using the app if you do not want telemetry uploaded. To request access to, correction of, or deletion of personal information we hold — including an optional Google-linked profile — email <a href="mailto:Bardethius@gmail.com">Bardethius@gmail.com</a>. We will take reasonable steps to honor the request, except where we must retain limited records (for example, to complete a request already in progress or to meet a legal obligation).</p>
+
+      <h2>9. Children</h2>
+      <p>NuAnalytics is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, email <a href="mailto:Bardethius@gmail.com">Bardethius@gmail.com</a> and we will delete it.</p>
+
+      <h2>10. Security</h2>
+      <p>We use HTTPS for the website and for communication between the app and our backend. Access to stored telemetry and profiles is restricted to service roles used by the backend. No method of transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
+
+      <h2>11. Changes</h2>
+      <p>We may update this policy as the product changes. When we do, we will post the revised policy on this page and update the effective date above. If a change is material, we will also update the Terms version the app asks you to accept, where that is reasonably practical.</p>
+
+      <h2>12. Contact</h2>
+      <p>Ricardo Mendez (NuAnalytics), Texas, USA. Email: <a href="mailto:Bardethius@gmail.com">Bardethius@gmail.com</a>.</p>
+    </article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="boilerplate">NuAnalytics isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+      <p class="footer-notes">NuAnalytics is an independent product. It is not affiliated with, endorsed by, or sponsored by NetEase, Marvel, or the publishers of Marvel Rivals. Marvel Rivals and related marks are trademarks of their respective owners.</p>
+      <div class="footer-row">
+        <p class="footer-meta">© 2026 Ricardo Mendez (NuAnalytics). Texas, USA.</p>
+        <nav class="footer-nav" aria-label="Legal">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+          <a href="mailto:Bardethius@gmail.com">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+      var dark = document.documentElement.dataset.theme === 'dark';
+      btn.setAttribute('aria-checked', dark ? 'true' : 'false');
+      btn.addEventListener('click', function () {
+        var on = document.documentElement.dataset.theme !== 'dark';
+        if (on) document.documentElement.dataset.theme = 'dark';
+        else delete document.documentElement.dataset.theme;
+        btn.setAttribute('aria-checked', on ? 'true' : 'false');
+        try { localStorage.setItem('nuanalytics.theme', on ? 'dark' : 'light'); } catch (e) {}
+      });
+    })();
+  </script>
+
+</body>
+</html>
