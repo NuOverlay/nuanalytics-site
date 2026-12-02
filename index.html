@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NuAnalytics — Analytics overlay for League of Legends and Marvel Rivals</title>
-  <meta name="description" content="Free Windows desktop overlay for League of Legends and Marvel Rivals. League champ-select help from public aggregate stats; Marvel Rivals draft tracking and pick suggestions. Private beta. Not endorsed by Riot Games.">
+  <title>NuAnalytics — Desktop analytics for League of Legends and Marvel Rivals</title>
+  <meta name="description" content="Free Windows desktop app for League of Legends and Marvel Rivals. League Tier List and champion pages from public aggregate stats. Private beta. NA at launch. Not endorsed by Riot Games.">
   <link rel="canonical" href="https://nuanalytics.app/">
   <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
   <meta name="theme-color" content="#121411">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nuanalytics.app/">
-  <meta property="og:title" content="NuAnalytics — Analytics overlay for League of Legends and Marvel Rivals">
-  <meta property="og:description" content="Free Windows desktop overlay for League of Legends and Marvel Rivals. No hidden in-match information. Private beta.">
+  <meta property="og:title" content="NuAnalytics — Desktop analytics for League of Legends and Marvel Rivals">
+  <meta property="og:description" content="Free Windows desktop app for League of Legends and Marvel Rivals. League Tier List and champion pages. No hidden in-game information. Private beta. NA at launch.">
   <link rel="stylesheet" href="/fonts/faces.css?v=3">
   <link rel="stylesheet" href="/styles.css?v=3">
   <script>
@@ -49,10 +49,10 @@
         <div class="title-block">
           <p class="eyebrow">League of Legends · Marvel Rivals</p>
           <div class="headline">
-            <h1>Analytics overlay</h1>
+            <h1>Desktop analytics</h1>
             <span class="live-badge"><i aria-hidden="true"></i>IN DEVELOPMENT · PRIVATE BETA</span>
           </div>
-          <p class="lede">NuAnalytics is a free, independent Windows desktop overlay for League of Legends and Marvel Rivals. For League, it helps you weigh champ-select options with public aggregate stats and gets out of the way when the game starts. For Marvel Rivals, a working prototype already tracks drafts and suggests picks from public meta data. It never gives hidden in-match information, and it never picks or bans for you.</p>
+          <p class="lede">NuAnalytics is a free, independent Windows desktop app for League of Legends and Marvel Rivals. For League, the desktop window shows a Tier List and champion pages built from public aggregate statistics. A champ-select overlay and a post-game summary are planned and are not in the app today. For Marvel Rivals, a working prototype tracks drafts and suggests picks from public meta data. The app does not show hidden in-game information, scout opponents, calculate MMR, or dictate a pick. League pages always show several options, each with a sample size.</p>
         </div>
       </section>
       <div class="readout" aria-label="Status">
@@ -63,20 +63,21 @@
         <div><span class="k">Status</span><span class="v">Private beta</span></div>
         <img class="crosshair" src="/brand/crosshair.svg" alt="">
       </div>
-      <p class="data-line">The app is not publicly listed yet. After Riot Games and Overwolf approval, it will be available through Overwolf. Until then, access is limited to a private beta. A free tier will remain if paid features are ever added. The first release has no ads. If ads are enabled later, they will appear only in the NuAnalytics desktop window, never over a game, a loading screen, or the Riot Client.</p>
+      <p class="data-line">The app is not publicly listed yet. After Riot Games and Overwolf approval, it will be available through Overwolf. Until then, access is limited to a private beta. The app is free to use. A free tier will remain if paid features are ever added. Ads appear only in the NuAnalytics desktop window. They never appear over the game, a loading screen, or the Riot Client, and they do not appear on login, sign-up, account, or empty screens. The first launch covers North America (NA). More regions are planned.</p>
 
       <section class="section" id="league">
         <p class="eyebrow">League of Legends</p>
         <h2>What it does for League</h2>
         <div class="grid-2">
           <article class="team-card">
-            <h2>The overlay <span class="card-meta">League</span></h2>
+            <h2>League pages <span class="card-meta">Desktop window</span></h2>
             <div class="body">
               <ul class="list">
-                <li>In champ select, lists several champion options for your assigned role, each with reasons from public aggregate win, pick, and ban rates for the patch, rank tier, role, and team needs.</li>
-                <li>You decide. Nothing is auto-picked, banned, or locked.</li>
-                <li>The overlay hides at the loading screen and match start. It does not display during gameplay.</li>
-                <li>After the game, a short summary from end-of-game data the client already shows (result, queue, patch), plus trends from your own matches.</li>
+                <li>A Tier List of aggregate stats per champion, for the patch, mode, region, rank bracket, and role. Each row shows a tier, win rate, pick rate, and ban rate where that mode has bans, plus the sample size and the trend.</li>
+                <li>A champion page with several build options, runes, items, skill order, best and worst lane matchups, and synergies. Every rate is shown with its sample size.</li>
+                <li>Modes are Ranked Solo/Duo, ARAM, and Arena. Arena champion rows show top-half rate, average placement, and 1st-place rate. Augments and Arena items show pick rates only. Win rates for Augments and Arena items are not shown.</li>
+                <li>You choose. The pages list several options with sample sizes. Nothing is auto-picked, banned, or locked, and no single pick is dictated.</li>
+                <li>Launch region is North America (NA). More regions are planned.</li>
               </ul>
             </div>
           </article>
@@ -84,25 +85,38 @@
             <div class="cov-head"><span>Riot policy</span><img src="/brand/slash-card.svg" alt=""></div>
             <h2>What it doesn’t</h2>
             <ul class="list">
-              <li>No hidden information, and no session-specific information that would have been unknown to you.</li>
+              <li>No hidden in-game information, and no session-specific information that would have been unknown to you.</li>
+              <li>No scouting of opponents, and no lookup of other players.</li>
               <li>No enemy cooldown, summoner-spell, item, ward, or jungle-timer tracking, and no unfair in-match advantage.</li>
-              <li>No Arena or augment statistics, including augment or Arena item win rates.</li>
+              <li>No unofficial MMR or ELO calculator.</li>
+              <li>No dictated pick. Pages show several options, each with a sample size.</li>
+              <li>No win rates for Augments or Arena items. Those rows are pick rates only. Arena champion stats (top-half rate, average placement, and 1st-place rate) are shown.</li>
               <li>No Brawl, Swarm, or Teamfight Tactics data, and no custom games.</li>
               <li>No other players’ Riot IDs, names, or PUUIDs, and no identifying players hidden by the game.</li>
-              <li>No unofficial MMR or ELO calculator, and no instruction-style “pick this” that dictates your decision.</li>
+              <li>No League match telemetry from the desktop app. It does not collect League game events.</li>
             </ul>
           </article>
         </div>
-        <p class="data-line">For League, a hosted backend calls Riot’s Match-V5, League-V4, and Data Dragon APIs to compute aggregate champion statistics. Only aggregates are stored; individual PUUIDs, Riot IDs, and raw matches from that process are not retained or shown. The API key stays on the server and is never shipped in the app. Champ-select and end-of-game state come from the League client through Overwolf’s Game Events Provider. There is no memory reading. Details are in the <a href="/privacy">Privacy Policy</a>.</p>
+        <p class="data-line">League numbers come from a server-side collector. It samples Ranked Solo/Duo, ARAM, and Arena matches through Riot’s League-V4 and Match-V5 APIs, including timelines, and reads static data from Data Dragon. It stores aggregate counts and a private, short-lived, compact pseudonymous match archive: one record per match, including the Riot match ID and each participant’s champion, build, and KDA. Names, Riot IDs, and PUUIDs are not stored. A PUUID is held only in memory during a collection run. Archive records are deleted automatically after a limited number of days. The archive is not sold or shared. It feeds only NuAnalytics. The API key stays on the server and is never shipped in the app. There is no memory reading. The desktop app does not collect League telemetry. Details are in the <a href="/privacy">Privacy Policy</a>.</p>
       </section>
 
       <section class="section" id="flow">
         <h2>League user flow</h2>
         <ol class="flow">
-          <li><strong>Install</strong><span>Install the Windows app, built on Overwolf Electron. No account is required. An optional Google, Discord, or email sign-in can sync settings.</span></li>
-          <li><strong>Champ select</strong><span>When champion select starts, the overlay lists several options for your role, each with the aggregate reasons behind it.</span></li>
-          <li><strong>You pick, it hides</strong><span>You make the decision. The overlay hides at the loading screen and match start, and does not show during gameplay.</span></li>
-          <li><strong>Post-game</strong><span>After the match, a short summary uses end-of-game data the client already presents (result, queue, patch), plus trends from your own matches.</span></li>
+          <li><strong>Install</strong><span>Install the Windows app, built on Overwolf Electron. No account is required to open the League pages.</span></li>
+          <li><strong>Open League</strong><span>Open the League page in the NuAnalytics desktop window.</span></li>
+          <li><strong>Pick mode and rank</strong><span>Choose Ranked Solo/Duo, ARAM, or Arena, and a rank bracket. Region at launch is NA. Set a role where the mode has one.</span></li>
+          <li><strong>Open a champion</strong><span>Open a champion for several build options, runes, items, skill order, matchups, and synergies. Each rate includes its sample size.</span></li>
+        </ol>
+      </section>
+
+      <section class="section" id="planned">
+        <p class="eyebrow">Not in the app today</p>
+        <h2>Planned, coming later</h2>
+        <ol class="flow">
+          <li><strong>Champ-select overlay</strong><span>Planned. A champ-select overlay is not part of the app today.</span></li>
+          <li><strong>Post-game summary</strong><span>Planned. A post-game summary is not part of the app today.</span></li>
+          <li><strong>Your own profile</strong><span>Planned and opt-in. You will be able to connect your own Riot account to see your own profile and rank. That uses Riot Account-V1 and Summoner-V4. Your account only. It is never used for other players.</span></li>
         </ol>
       </section>
 
@@ -125,43 +139,43 @@
 
       <section class="section" id="screenshots">
         <h2>League screenshots</h2>
-        <p class="data-line" style="margin-top:0; margin-bottom:14px;">League UI is still in development, so these are placeholders — not live captures. Mockups of this user flow will replace them before a Riot Production application is submitted. The Marvel Rivals prototype already has a working desktop and overlay UI in the app itself.</p>
+        <p class="data-line" style="margin-top:0; margin-bottom:14px;">These frames are reserved for real captures of the League pages that already run in the desktop window. The images are not in yet, so each frame is a placeholder. The Marvel Rivals prototype already has a working desktop and overlay UI in the app itself.</p>
         <div class="shots">
           <figure class="shot">
             <div class="ad-label"><span>Placeholder 1 of 3</span><span>+</span></div>
-            <div class="ad-frame">
+            <div class="ad-frame" data-screenshot="/screenshots/league-tier-list.png">
               <div class="shot-frame">
                 <img src="/brand/scan.svg" alt="">
                 <span class="shot-badge">Placeholder</span>
-                <span>Champ select — not captured yet</span>
+                <span>Tier List — not captured yet</span>
               </div>
               <i class="tick tl"></i><i class="tick br"></i>
             </div>
-            <figcaption>Champ select: a list of champion options for your role, each with the aggregate reasons behind it.</figcaption>
+            <figcaption>Tier List in the desktop window: mode, region, rank bracket, and role, with tier, win, pick, and ban rate, sample size, and trend on each champion.</figcaption>
           </figure>
           <figure class="shot">
             <div class="ad-label"><span>Placeholder 2 of 3</span><span>+</span></div>
-            <div class="ad-frame">
+            <div class="ad-frame" data-screenshot="/screenshots/league-champion.png">
               <div class="shot-frame">
                 <img src="/brand/scan.svg" alt="">
                 <span class="shot-badge">Placeholder</span>
-                <span>Hides at match start — not captured yet</span>
+                <span>Champion page — not captured yet</span>
               </div>
               <i class="tick tl"></i><i class="tick br"></i>
             </div>
-            <figcaption>The overlay hiding at loading screen and match start. Nothing is shown during gameplay.</figcaption>
+            <figcaption>Champion page: several build options, runes, items, skill order, and best and worst lane matchups, each with a sample size.</figcaption>
           </figure>
           <figure class="shot">
             <div class="ad-label"><span>Placeholder 3 of 3</span><span>+</span></div>
-            <div class="ad-frame">
+            <div class="ad-frame" data-screenshot="/screenshots/league-arena.png">
               <div class="shot-frame">
                 <img src="/brand/scan.svg" alt="">
                 <span class="shot-badge">Placeholder</span>
-                <span>Post-game summary — not captured yet</span>
+                <span>Arena — not captured yet</span>
               </div>
               <i class="tick tl"></i><i class="tick br"></i>
             </div>
-            <figcaption>Post-game summary from end-of-game data the client already presents (result, queue, patch), plus trends from your own matches.</figcaption>
+            <figcaption>Arena: champion top-half rate, average placement, and 1st-place rate. Augments and Arena items show pick rates only, with no win rates.</figcaption>
           </figure>
         </div>
       </section>
