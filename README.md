@@ -1,6 +1,6 @@
 # nuanalytics-site
 
-Public marketing site for [NuAnalytics](https://nuanalytics.app), the Overwolf overlay for League of Legends and Marvel Rivals. It holds the product page, privacy policy, terms of use, and the `riot.txt` placeholder Riot uses when reviewing API access.
+Public marketing site for [NuAnalytics](https://nuanalytics.app), the Overwolf desktop app for League of Legends and Marvel Rivals. League ships as a Tier List and champion pages in the desktop window. A champ-select overlay and a post-game summary are planned and are not in the app today. It holds the product page, privacy policy, terms of use, and the `riot.txt` placeholder Riot uses when reviewing API access.
 
 ## Hosting
 
