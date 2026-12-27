@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NuAnalytics — Desktop analytics for League of Legends and Marvel Rivals</title>
-  <meta name="description" content="Free Windows desktop app for League of Legends and Marvel Rivals. League Tier List and champion pages from public aggregate stats. Private beta. NA at launch. Not endorsed by Riot Games.">
+  <meta name="description" content="Free Windows desktop app for League of Legends and Marvel Rivals. League Tier List, champion pages, a champion-select helper, an in-game overlay and game review. Private beta. NA at launch. Not endorsed by Riot Games.">
   <link rel="canonical" href="https://nuanalytics.app/">
   <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nuanalytics.app/">
   <meta property="og:title" content="NuAnalytics — Desktop analytics for League of Legends and Marvel Rivals">
-  <meta property="og:description" content="Free Windows desktop app for League of Legends and Marvel Rivals. League Tier List and champion pages. No hidden in-game information. Private beta. NA at launch.">
+  <meta property="og:description" content="Free Windows desktop app for League of Legends and Marvel Rivals. League Tier List, champion pages, a champion-select helper and an in-game overlay. No hidden in-game information. Private beta. NA at launch.">
   <link rel="stylesheet" href="/fonts/faces.css?v=3">
   <link rel="stylesheet" href="/styles.css?v=3">
   <script>
@@ -52,7 +52,7 @@
             <h1>Desktop analytics</h1>
             <span class="live-badge"><i aria-hidden="true"></i>IN DEVELOPMENT · PRIVATE BETA</span>
           </div>
-          <p class="lede">NuAnalytics is a free, independent Windows desktop app for League of Legends and Marvel Rivals. For League, the desktop window shows a Tier List and champion pages built from public aggregate statistics. A champ-select overlay and a post-game summary are planned and are not in the app today. For Marvel Rivals, a working prototype tracks drafts and suggests picks from public meta data. The app does not show hidden in-game information, scout opponents, calculate MMR, or dictate a pick. League pages always show several options, each with a sample size.</p>
+          <p class="lede">NuAnalytics is a free, independent Windows desktop app for League of Legends and Marvel Rivals. For League, it has a Tier List and champion pages built from public aggregate statistics, a champion-select helper, build and rune import, an in-game overlay, and a review of your own finished games. For Marvel Rivals, a working prototype tracks drafts and suggests picks from public meta data. The app does not show hidden in-game information, identify players in champion select, calculate MMR, or dictate a pick. League pages always show several options, each with a sample size.</p>
         </div>
       </section>
       <div class="readout" aria-label="Status">
@@ -75,8 +75,8 @@
               <ul class="list">
                 <li>A Tier List of aggregate stats per champion, for the patch, mode, region, rank bracket, and role. Each row shows a tier, win rate, pick rate, and ban rate where that mode has bans, plus the sample size and the trend.</li>
                 <li>A champion page with several build options, runes, items, skill order, best and worst lane matchups, and synergies. Every rate is shown with its sample size.</li>
-                <li>Modes are Ranked Solo/Duo, ARAM, and Arena. Arena champion rows show top-half rate, average placement, and 1st-place rate. Augments and Arena items show pick rates only. Win rates for Augments and Arena items are not shown.</li>
-                <li>You choose. The pages list several options with sample sizes. Nothing is auto-picked, banned, or locked, and no single pick is dictated.</li>
+                <li>Modes are Ranked Solo/Duo, ARAM, ARAM: Mayhem when it is in rotation, and Arena. Arena champion rows show top-half rate, average placement, and 1st-place rate. Augments and Arena items show pick rates only. Win rates for Augments and Arena items are not shown.</li>
+                <li>You choose. The pages list several options with sample sizes, and no single pick is dictated.</li>
                 <li>Launch region is North America (NA). More regions are planned.</li>
               </ul>
             </div>
@@ -86,27 +86,56 @@
             <h2>What it doesn’t</h2>
             <ul class="list">
               <li>No hidden in-game information, and no session-specific information that would have been unknown to you.</li>
-              <li>No scouting of opponents, and no lookup of other players.</li>
-              <li>No enemy cooldown, summoner-spell, item, ward, or jungle-timer tracking, and no unfair in-match advantage.</li>
+              <li>No names, ranks, or histories of other players in champion select.</li>
+              <li>No timers for enemy abilities, ultimates, or summoner spells, no ward or jungle-camp timers, and no unfair in-match advantage.</li>
               <li>No unofficial MMR or ELO calculator.</li>
               <li>No dictated pick. Pages show several options, each with a sample size.</li>
               <li>No win rates for Augments or Arena items. Those rows are pick rates only. Arena champion stats (top-half rate, average placement, and 1st-place rate) are shown.</li>
               <li>No Brawl, Swarm, or Teamfight Tactics data, and no custom games.</li>
-              <li>No other players’ Riot IDs, names, or PUUIDs, and no identifying players hidden by the game.</li>
-              <li>No League match telemetry from the desktop app. It does not collect League game events.</li>
+              <li>No uploading of other players’ Riot IDs, names, or PUUIDs, and no identifying players hidden by the game.</li>
+              <li>No League match telemetry from the desktop app. The overlay reads game events on your computer and does not upload them.</li>
             </ul>
           </article>
         </div>
-        <p class="data-line">League numbers come from a server-side collector. It samples Ranked Solo/Duo, ARAM, and Arena matches through Riot’s League-V4 and Match-V5 APIs, including timelines, and reads static data from Data Dragon. It stores aggregate counts and a private, short-lived, compact pseudonymous match archive: one record per match, including the Riot match ID and each participant’s champion, build, and KDA. Names, Riot IDs, and PUUIDs are not stored. A PUUID is held only in memory during a collection run. Archive records are deleted automatically after a limited number of days. The archive is not sold or shared. It feeds only NuAnalytics. The API key stays on the server and is never shipped in the app. There is no memory reading. The desktop app does not collect League telemetry. Details are in the <a href="/privacy">Privacy Policy</a>.</p>
+        <div class="grid-2" style="margin-top:16px;">
+          <article class="team-card">
+            <h2>Champion select <span class="card-meta">Live Match window</span></h2>
+            <div class="body">
+              <ul class="list">
+                <li>Suggested picks and bans for each role, from aggregate stats, the champions already picked or banned, and your own champion mastery. You can turn mastery off.</li>
+                <li>A rating for each team’s draft, from champion data only.</li>
+                <li>Click a suggestion on your turn to hover it in the League Client. You lock in yourself. During your ban turn, clicking a champion bans it.</li>
+                <li>The app never picks, bans, or locks in without your click.</li>
+                <li>Build import. When you lock in, the app adds one rune page, one item set, and two summoner spells to your League Client. After that it writes only when you press Import. If you have no free rune page, it writes over the page you have selected. You can turn each part off.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="team-card">
+            <h2>In game and after <span class="card-meta">Overlay and Home</span></h2>
+            <div class="body">
+              <ul class="list">
+                <li>Countdowns for dragon, baron, Rift Herald, Voidgrubs, the first Honeyfruit, and destroyed inhibitors, from the game clock and the game’s own events.</li>
+                <li>Gold still needed for the next item in your build, with a short pulse when you can afford a part, and the next ability to level in the skill order you follow.</li>
+                <li>Item value for each team and lane, from items visible on the scoreboard, and your own stats beside the average for your rank.</li>
+                <li>Home shows your own rank, LP history, and recent games, with a review of your last game.</li>
+                <li>You can open another player’s profile by Riot ID or from a finished game. It shows the rank and last 20 games that your own League Client shares. Private profiles are not shown, and the app does not upload profiles.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <p class="data-line">League numbers come from a server-side collector. It samples Ranked Solo/Duo, ARAM, ARAM: Mayhem (when it is in rotation), and Arena matches through Riot’s League-V4 and Match-V5 APIs, including timelines, and reads static data from Data Dragon. It stores aggregate counts and a private, short-lived, compact pseudonymous match archive: one record per match, including the Riot match ID and each participant’s champion, build, and KDA. Names, Riot IDs, and PUUIDs are not stored. A PUUID is held only in memory during a collection run. Archive records are deleted automatically after a limited number of days, except that the newest patch of each mode is kept. The archive is not sold or shared. It feeds only NuAnalytics. The API key stays on the server and is never shipped in the app. NuAnalytics does not read game memory. The desktop app does not upload League telemetry. Details are in the <a href="/privacy">Privacy Policy</a>.</p>
       </section>
 
       <section class="section" id="flow">
         <h2>League user flow</h2>
         <ol class="flow">
-          <li><strong>Install</strong><span>Install the Windows app, built on Overwolf Electron. No account is required to open the League pages.</span></li>
+          <li><strong>Install</strong><span>Install the Windows app, built on Overwolf Electron. No account is required.</span></li>
           <li><strong>Open League</strong><span>Open the League page in the NuAnalytics desktop window.</span></li>
-          <li><strong>Pick mode and rank</strong><span>Choose Ranked Solo/Duo, ARAM, or Arena, and a rank bracket. Region at launch is NA. Set a role where the mode has one.</span></li>
+          <li><strong>Pick mode and rank</strong><span>Choose Ranked Solo/Duo, ARAM, ARAM: Mayhem when it is in rotation, or Arena, and a rank bracket. Region at launch is NA. Set a role where the mode has one.</span></li>
           <li><strong>Open a champion</strong><span>Open a champion for several build options, runes, items, skill order, matchups, and synergies. Each rate includes its sample size.</span></li>
+          <li><strong>Draft</strong><span>In champion select, the Live Match window shows both teams’ champions and suggestions for each role. You pick, ban, and lock in. Locking in imports your build.</span></li>
+          <li><strong>Play</strong><span>The overlay appears in game. You can move, resize, or hide its boxes.</span></li>
+          <li><strong>Review</strong><span>After the game, Home shows a timeline and review of your own game.</span></li>
         </ol>
       </section>
 
@@ -114,9 +143,7 @@
         <p class="eyebrow">Not in the app today</p>
         <h2>Planned, coming later</h2>
         <ol class="flow">
-          <li><strong>Champ-select overlay</strong><span>Planned. A champ-select overlay is not part of the app today.</span></li>
-          <li><strong>Post-game summary</strong><span>Planned. A post-game summary is not part of the app today.</span></li>
-          <li><strong>Your own profile</strong><span>Planned and opt-in. You will be able to connect your own Riot account to see your own profile and rank. That uses Riot Account-V1 and Summoner-V4. Your account only. It is never used for other players.</span></li>
+          <li><strong>Riot account link</strong><span>Planned and opt-in. Today, Home reads your own rank and games from your signed-in League Client. Later, you will be able to connect your own Riot account to see your own profile and rank. That uses Riot Account-V1 and Summoner-V4. Your account only. It is never used for other players.</span></li>
         </ol>
       </section>
 
