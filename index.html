@@ -14,7 +14,7 @@
   <meta property="og:title" content="NuAnalytics — Desktop analytics for League of Legends and Marvel Rivals">
   <meta property="og:description" content="Free Windows desktop app for League of Legends and Marvel Rivals. League Tier List, champion pages, a champion-select helper and an in-game overlay. No hidden in-game information. Private beta. NA, EUW, and KR at launch.">
   <link rel="stylesheet" href="/fonts/faces.css?v=3">
-  <link rel="stylesheet" href="/styles.css?v=3">
+  <link rel="stylesheet" href="/styles.css?v=4">
   <script>
     try {
       if (localStorage.getItem('nuanalytics.theme') === 'dark') document.documentElement.dataset.theme = 'dark';
@@ -166,43 +166,37 @@
 
       <section class="section" id="screenshots">
         <h2>League screenshots</h2>
-        <p class="data-line" style="margin-top:0; margin-bottom:14px;">These frames are reserved for real captures of the League pages that already run in the desktop window. The images are not in yet, so each frame is a placeholder. The Marvel Rivals prototype already has a working desktop and overlay UI in the app itself.</p>
+        <p class="data-line" style="margin-top:0; margin-bottom:14px;">These show the League pages in a preview of the desktop app, with live statistics for patch 26.24 from December 27, 2026. They are cropped to the page itself, without the window header and the ad spaces. Select a picture to see it in full.</p>
         <div class="shots">
           <figure class="shot">
-            <div class="ad-label"><span>Placeholder 1 of 3</span><span>+</span></div>
-            <div class="ad-frame" data-screenshot="/screenshots/league-tier-list.png">
-              <div class="shot-frame">
-                <img src="/brand/scan.svg" alt="">
-                <span class="shot-badge">Placeholder</span>
-                <span>Tier List — not captured yet</span>
-              </div>
+            <div class="ad-label"><span>Tier List</span><span>1 of 3</span></div>
+            <div class="ad-frame">
+              <a class="shot-link" href="/screenshots/league-tier-list.png">
+                <img src="/screenshots/league-tier-list.png" width="1118" height="664" loading="lazy" alt="NuAnalytics Tier List for Ranked Solo/Duo, Emerald+, all regions: Zyra, Vel’Koz, Sion, Rell, Yasuo and Alistar with tier, win rate, pick rate, ban rate, games, trend and counters.">
+              </a>
               <i class="tick tl"></i><i class="tick br"></i>
             </div>
-            <figcaption>Tier List in the desktop window: mode, region, rank bracket, and role, with tier, win, pick, and ban rate, sample size, and trend on each champion.</figcaption>
+            <figcaption>Tier List: mode, region, rank bracket, and role, with tier, win, pick, and ban rate, sample size, and trend on each champion.</figcaption>
           </figure>
           <figure class="shot">
-            <div class="ad-label"><span>Placeholder 2 of 3</span><span>+</span></div>
-            <div class="ad-frame" data-screenshot="/screenshots/league-champion.png">
-              <div class="shot-frame">
-                <img src="/brand/scan.svg" alt="">
-                <span class="shot-badge">Placeholder</span>
-                <span>Champion page — not captured yet</span>
-              </div>
+            <div class="ad-label"><span>Champion page</span><span>2 of 3</span></div>
+            <div class="ad-frame">
+              <a class="shot-link" href="/screenshots/league-champion.png">
+                <img src="/screenshots/league-champion.png" width="1118" height="1634" loading="lazy" alt="NuAnalytics champion page for Ahri mid in Ranked Solo/Duo: two builds with win rates and games, a rune page, items, summoner spells, skill order and toughest lanes.">
+              </a>
               <i class="tick tl"></i><i class="tick br"></i>
             </div>
-            <figcaption>Champion page: several build options, runes, items, skill order, and best and worst lane matchups, each with a sample size.</figcaption>
+            <figcaption>Champion page: several build options, runes, items, skill order, and lane matchups. Build options show their sample size.</figcaption>
           </figure>
           <figure class="shot">
-            <div class="ad-label"><span>Placeholder 3 of 3</span><span>+</span></div>
-            <div class="ad-frame" data-screenshot="/screenshots/league-arena.png">
-              <div class="shot-frame">
-                <img src="/brand/scan.svg" alt="">
-                <span class="shot-badge">Placeholder</span>
-                <span>Arena — not captured yet</span>
-              </div>
+            <div class="ad-label"><span>Arena page</span><span>3 of 3</span></div>
+            <div class="ad-frame">
+              <a class="shot-link" href="/screenshots/league-arena.png">
+                <img src="/screenshots/league-arena.png" width="1118" height="1750" loading="lazy" alt="NuAnalytics Arena page for Ahri: top-half rate, average placement, first-place rate, items and Augments by pick rate, and best and worst teammates.">
+              </a>
               <i class="tick tl"></i><i class="tick br"></i>
             </div>
-            <figcaption>Arena: champion top-half rate, average placement, and 1st-place rate. Augments and Arena items show pick rates only, with no win rates.</figcaption>
+            <figcaption>Arena page: champion top-half rate, average placement, and 1st-place rate. Augments and Arena items show pick rates only, with no win rates.</figcaption>
           </figure>
         </div>
       </section>
