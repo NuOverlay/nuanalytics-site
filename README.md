@@ -16,7 +16,7 @@ These are plain static files. There is no build step: set the Pages build comman
 
 ### Cache-busting CSS
 
-Cloudflare caches `styles.css` for four hours. Whenever you change `styles.css`, bump the `?v=N` query on every `styles.css` link in the HTML files (`index.html`, `privacy.html`, `terms.html`, `404.html`). The current version is `v=3`.
+Cloudflare caches `styles.css` for four hours. Whenever you change `styles.css`, bump the `?v=N` query on every `styles.css` link in the HTML files (`index.html`, `privacy.html`, `terms.html`, `404.html`). The current version is `v=4`.
 
 ### Do not add `_redirects`
 
