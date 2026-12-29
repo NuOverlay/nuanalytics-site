@@ -91,7 +91,7 @@
               <li>No unofficial MMR or ELO calculator.</li>
               <li>No dictated pick. Pages show several options, each with a sample size.</li>
               <li>No win rates for Augments or Arena items. Those rows are pick rates only. Arena champion stats (top-half rate, average placement, and 1st-place rate) are shown.</li>
-              <li>No Brawl, Swarm, or Teamfight Tactics data, and no custom games.</li>
+              <li>No Brawl, League Classic, Swarm, or Teamfight Tactics data. Custom games are left out of our statistics and of other players’ profiles.</li>
               <li>No uploading of other players’ Riot IDs, names, or PUUIDs, and no identifying players hidden by the game.</li>
               <li>No League match telemetry from the desktop app. The overlay reads game events on your computer and does not upload them.</li>
             </ul>
@@ -123,7 +123,7 @@
             </div>
           </article>
         </div>
-        <p class="data-line">League numbers come from a server-side collector. It samples Ranked Solo/Duo, ARAM, ARAM: Mayhem (when it is in rotation), and Arena matches through Riot’s League-V4 and Match-V5 APIs, including timelines, and reads static data from Data Dragon. It stores aggregate counts and a private, short-lived, compact pseudonymous match archive: one record per match, including the Riot match ID and each participant’s champion, build, and KDA. Names, Riot IDs, and PUUIDs are not stored. A PUUID is held only in memory during a collection run. Archive records are deleted automatically after a limited number of days, except that the newest patch of each mode is kept. The archive is not sold or shared. It feeds only NuAnalytics. The API key stays on the server and is never shipped in the app. NuAnalytics does not read game memory. The desktop app does not upload League telemetry. Details are in the <a href="/privacy">Privacy Policy</a>.</p>
+        <p class="data-line">League numbers come from a server-side collector. It samples Ranked Solo/Duo, ARAM, ARAM: Mayhem (when it is in rotation), and Arena matches through Riot’s League-V4 and Match-V5 APIs, including timelines, and reads static data from Data Dragon and Augment data from CommunityDragon. The app also loads rank crests, objective pictures, and Augment icons from CommunityDragon. It stores aggregate counts and a private, short-lived, compact pseudonymous match archive: one record per match, including the Riot match ID and each participant’s champion, build, and KDA. Names, Riot IDs, and PUUIDs are not stored. A PUUID is held only in memory during a collection run. Archive records are deleted automatically after a limited number of days, except that the newest patch of each mode is kept. The archive is not sold or shared. It feeds only NuAnalytics. The API key stays on the server and is never shipped in the app. NuAnalytics does not read game memory. The desktop app does not upload League telemetry. Details are in the <a href="/privacy">Privacy Policy</a>.</p>
       </section>
 
       <section class="section" id="flow">
